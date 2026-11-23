@@ -1,4 +1,3 @@
-<!--To dajemy zawsze na samym początku-->
 <!DOCTYPE html>
 
 <html lang="pl">
@@ -19,10 +18,7 @@
     <meta http-equiv="Content-Language" content="pl">
     <meta name charset="UTF-8">
 
-
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
 
     <!--FAVICON-->
     <link rel="shortcut icon" type="image/png" href="../images/favicon-white.ico" />
@@ -43,53 +39,7 @@
     <link rel="stylesheet" href="../middlers.css">
     <link rel="stylesheet" href="../middlersOver800.css" media="screen and (min-width:800px)">
 
-
-
-
-    <!--Skrypt żeby zadziałało wysyłanie formularza -->
-
-    <!-- to dodajemy, żeby działała jQuery ale dopiero po opublikowaniu strony -->
-
-    <!--
-<script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
-
-    <script>
-        $(document).ready(function () {
-            $("html").on("submit", "#contact_form", function (e) {
-                e.preventDefault();
-                $("#send_form_status").html('').hide();
-                var data = $("#contact_form").serialize();
-                $.post("send_form.php", data, function (res) {
-                    $("#send_form_status").html(res.msg).show();
-                    if (res.status == 1) {
-                        $("#contact_form")[0].reset();
-                        window.location.href = 'thx.html';
-                    }
-                });
-            });
-        });
-    </script>-->
-
-
-
-    <!-- Smartsupp Live Chat script 
-    <script type="text/javascript">
-        var _smartsupp = _smartsupp || {};
-        _smartsupp.key = '0a8159dfb391a7da28c70dfa3ba561ea988b6b02';
-        window.smartsupp || (function (d) {
-            var s, c, o = smartsupp = function () { o._.push(arguments) }; o._ = [];
-            s = d.getElementsByTagName('script')[0]; c = d.createElement('script');
-            c.type = 'text/javascript'; c.charset = 'utf-8'; c.async = true;
-            c.src = 'https://www.smartsuppchat.com/loader.js?'; s.parentNode.insertBefore(c, s);
-        })(document);
-    </script>
--->
-
-
-
 </head>
-
-
 
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -97,12 +47,7 @@
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-
-
-
-
     <div>
-
         <div style="margin-bottom: 20px;"></div>
 
         <!--1 cytat-->
@@ -117,7 +62,6 @@
                     jestem mobilny.</span> Aby spotkać się z&nbsp;Tobą tam, gdzie jest Ci najwygodniej.
             </h3>
         </div>
-
 
         <!--kontener kontaktowy-->
         <div class="containterEtapy1Kontakt">
@@ -142,23 +86,12 @@
                     class="button_no_borders" type="button">+ 48
                     692 409 120</button>
 
-                <button style="margin-left: auto;
-                margin-right: auto; display: block;" type="button" class="button_no_borders "
-                    onclick="window.open('https://join.skype.com/invite/ot62Vof08tqy')">Dołącz
-                    na SKYPE</button>
-
-
                 <button style="font-size: 14px; margin-left: auto;
                 margin-right: auto; display: block;" id="openInternetForm" type="button" class="button_no_borders"
-                    onclick="window.open('https://forms.zohopublic.eu/jakubickim/form/abc/formperma/4CTCfBkz-6-h29FkJPHQmyeFShrErtcsuppDiUTmZOI')">
+                    onclick="window.open('https://crm.middlers.pl/creditability?userId=a7b178f6-2bb0-41d3-81df-8b6de47cc956')">
                     OBLICZ ZDOLNOŚĆ <br> KREDYTOWĄ
                 </button>
-
-
-
-
             </div>
-
 
             <div class="cardEtapyPrawa">
 
@@ -364,11 +297,10 @@
                                 Email: formData.get('Email') || '',
                                 Phone: formData.get('Phone') || '',
                                 Description: formData.get('Description') || '',
-                                UserId: 'c54da87c-17af-4148-8858-0dd346a3ef3c'
+                                UserId: 'a7b178f6-2bb0-41d3-81df-8b6de47cc956'
                             };
 
-                            //fetch('https://localhost:7038/api/clients', {
-                            fetch('https://fincrm-c4bwf6aeegc8ehd9.polandcentral-01.azurewebsites.net/api/clients', {
+                            fetch('https://crm.middlers.pl/api/clients', {
                                 method: 'POST',
                                 headers: { 'Content-Type': 'application/json' },
                                 body: JSON.stringify(data)
@@ -379,26 +311,17 @@
                                 })
                                 .then(() => {
                                     form.reset();
-                                    window.location.href = 'http://127.0.0.1:5500/kontakt/thx.html';
+                                    window.location.href = 'https://middlers.pl/kontakt/thx.html';
                                 })
                                 .catch(error => {
                                     console.error('Błąd:', error);
-                                    alert('Wystąpił problem z wysłaniem formularza.');
+                                    alert('Wystąpił problem z wysłaniem formularza. Napisz na marek.jakubicki@middlers.pl aby rozwiązać problem.');
                                 });
                         }
                     </script>
-                    <!-- ...existing code below... -->
-
-
                 </div>
-
-
             </div>
-
-
-
         </div>
-
 
 </body>
 <!-- Tu START navigation Bar -->
@@ -411,12 +334,7 @@
 <script src="../footerBar.js"></script>
 <!-- Tu KONIEC FooterBar -->
 
-
-
-
 <!--To jest ścieżka do javaScript-->
 <script src="../script.js"></script>
-
-
 
 </html>
